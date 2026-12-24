@@ -2,7 +2,7 @@
 
 邓博文（[longmao623](https://github.com/longmao623)）的项目集合索引。
 
-大部分仓库为私有。本索引本身公开，仅列出项目名称与用途。
+[工具与 Skill](#工具与-skill) · [3D 与视觉实验](#3d-与视觉实验) · [学术与作业](#学术与作业) · [站点与前端](#站点与前端)
 
 ---
 
@@ -22,6 +22,7 @@
 
 | 项目 | 说明 | 关键点 |
 |------|------|--------|
+| [吞星 · Star Eater](https://github.com/longmao623/power-show) | 实时渲染黑洞与吸积盘，支持拖动视角和投放星体 | WebGL2，浏览器直接打开 `index.html` |
 | [lab-3d-shop](https://github.com/longmao623/lab-3d-shop) | 3D 沉浸式电商展厅 | GLB 模型、烘焙流程、多页路由、素材授权清单 |
 | [mv-sunneverfalls](https://github.com/longmao623/mv-sunneverfalls) | 日不落 MV 音乐可视化 | 三个动画变体，纯前端实现 |
 
